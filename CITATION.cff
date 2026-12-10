@@ -8,9 +8,14 @@ authors:
     name: nirholas
 repository-code: "https://github.com/nirholas/lstm-bitcoin-prediction.ipynb"
 url: "https://github.com/nirholas/lstm-bitcoin-prediction.ipynb"
-license-url: "https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/main/LICENSE"
-version: "1.0.0"
-date-released: "2026-02-11"
+license-url: "https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/master/LICENSE"
+version: "0.1.0"
+date-released: "2026-11-11"
 keywords:
-  - open-source
-  - nirholas
+  - bitcoin
+  - lstm
+  - keras
+  - time-series-forecasting
+  - price-prediction
+  - jupyter-notebook
+  - deep-learning

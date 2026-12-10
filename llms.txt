@@ -1,9 +1,29 @@
 # lstm-bitcoin-prediction.ipynb
 
-> lstm-bitcoin-prediction
+> A single Jupyter notebook that trains a Keras LSTM neural network on daily BTC/USD candles from CryptoCompare to predict Bitcoin's next-day closing price, then compares predicted daily returns with actual ones. A machine-learning exercise, not a trading tool.
 
-## Links
+Key facts:
 
-- Repository: https://github.com/nirholas/lstm-bitcoin-prediction.ipynb
-- Author: https://github.com/nirholas
-- Full documentation: https://raw.githubusercontent.com/nirholas/lstm-bitcoin-prediction.ipynb/main/llms-full.txt
+- One file does everything: `lstm-bitcoin-prediction.ipynb` downloads data, trains the model and plots the results. Saved outputs are committed.
+- Data: CryptoCompare `histoday` endpoint, `limit=2000`. The endpoint requires an API key, read from the `CRYPTOCOMPARE_API_KEY` environment variable.
+- Model: Keras `Sequential` with one LSTM layer (20 units), dropout 0.25, `Dense(1)`, linear activation, MAE loss, Adam optimizer, 50 epochs, batch size 4, 7-day input windows.
+- Saved run (2018): 2,001 daily candles from 2013-01-17 to 2018-07-10, test MAE 0.0367 on the normalised target.
+- Finding: predicted and actual daily returns correlate at -0.09, and at 0.99 once the prediction is shifted back one day. The model mostly repeats the latest known price, so it is not a usable forecast.
+- License: all rights reserved. Public to read; reuse needs the owner's permission.
+- Default branch: `master`.
+
+## Docs
+
+- [README](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/master/README.md): quick start, what each step does, saved results, tuning table, FAQ
+- [Full text for LLMs](https://raw.githubusercontent.com/nirholas/lstm-bitcoin-prediction.ipynb/master/llms-full.txt): README content plus the notebook's code cells
+
+## Code
+
+- [The notebook](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/master/lstm-bitcoin-prediction.ipynb): data download, windowing, model, training, evaluation
+- [Tests](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/master/tests/test_notebook.py): run the notebook's data helpers with pandas and numpy only
+- [requirements.txt](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/master/requirements.txt): Python packages
+
+## Optional
+
+- [AGENTS.md](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/master/AGENTS.md): how to edit and test the notebook
+- [Open in Google Colab](https://colab.research.google.com/github/nirholas/lstm-bitcoin-prediction.ipynb/blob/master/lstm-bitcoin-prediction.ipynb)

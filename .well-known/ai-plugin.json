@@ -2,8 +2,8 @@
     "schema_version": "v1",
     "name_for_human": "lstm-bitcoin-prediction.ipynb",
     "name_for_model": "lstm_bitcoin_prediction_ipynb",
-    "description_for_human": "lstm-bitcoin-prediction",
-    "description_for_model": "lstm-bitcoin-prediction",
+    "description_for_human": "Jupyter notebook that trains a Keras LSTM on daily BTC/USD candles from CryptoCompare to predict Bitcoin's next-day closing price.",
+    "description_for_model": "Jupyter notebook that trains a Keras LSTM on daily BTC/USD candles from CryptoCompare to predict Bitcoin's next-day closing price. Documentation only: this repository exposes no API. Read llms.txt and the README.",
     "auth": {
         "type": "none"
     },
@@ -12,5 +12,5 @@
     },
     "logo_url": "https://github.com/nirholas.png",
     "contact_email": "nirholas@users.noreply.github.com",
-    "legal_info_url": "https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/main/LICENSE"
+    "legal_info_url": "https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/blob/master/LICENSE"
 }

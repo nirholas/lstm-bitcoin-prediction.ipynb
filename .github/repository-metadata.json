@@ -1,16 +1,19 @@
 {
     "name": "lstm-bitcoin-prediction.ipynb",
-    "description": "lstm-bitcoin-prediction",
-    "version": "1.0.0",
+    "description": "Jupyter notebook that trains a Keras LSTM on daily BTC/USD candles from CryptoCompare to predict Bitcoin's next-day closing price.",
+    "version": "0.1.0",
     "publisher": "nirholas",
     "repository": "https://github.com/nirholas/lstm-bitcoin-prediction.ipynb",
     "language": "Jupyter Notebook",
     "topics": [
         "bitcoin",
         "lstm",
-        "nirholas",
-        "ipynb",
-        "open-source",
-        "prediction"
+        "keras",
+        "tensorflow",
+        "deep-learning",
+        "time-series",
+        "price-prediction",
+        "jupyter-notebook",
+        "python"
     ]
 }

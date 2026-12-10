@@ -1,27 +1,29 @@
 # Contributing to lstm-bitcoin-prediction.ipynb
 
-Thanks for your interest in contributing! Every contribution helps make this project better.
+Bug reports, corrections and improvements to the notebook are welcome.
 
-## Ways to Contribute
+## Before you open a pull request
 
-- Report bugs
-- Suggest features
-- Improve documentation
-- Submit pull requests
-- Star the repo
+1. Run the tests. They execute the notebook's helper cells and need only pandas and numpy:
 
-## Pull Request Process
+   ```bash
+   pip install pandas numpy
+   python -m unittest discover -s tests -v
+   ```
 
-1. Fork the repo
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a PR with a clear description
+2. For a bug fix, add a failing test to `tests/test_notebook.py` first, then change the notebook cell.
+3. Keep the diff small. Do not re-run the whole notebook unless the change is about the results: a re-run replaces every saved output and embedded plot.
+4. Never commit an API key. The notebook reads it from `CRYPTOCOMPARE_API_KEY`.
+5. If a change alters the numbers quoted in the README, update the README, `llms.txt` and `llms-full.txt` in the same pull request.
 
-## Code of Conduct
+## Reporting a bug
 
-Please read and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+Open an issue with the cell that failed, the full error text, and your Python, pandas and Keras versions.
 
-## Questions?
+## License
 
-Open an issue — there are no dumb questions.
+The [LICENSE](LICENSE) reserves all rights. By submitting a contribution you agree that the copyright owner may use it in this project.
+
+## Code of conduct
+
+Please read and follow the [Code of Conduct](CODE_OF_CONDUCT.md).

@@ -1,20 +1,20 @@
 # Security Policy
 
-## Overview
+This repository is a single Jupyter notebook. It runs locally, places no orders and stores no credentials. The only secret involved is your own CryptoCompare API key, which the notebook reads from the `CRYPTOCOMPARE_API_KEY` environment variable.
 
-lstm-bitcoin-prediction.ipynb: lstm-bitcoin-prediction
+## Reporting a vulnerability
 
-## Reporting a Vulnerability
+Do not open a public issue. Report it privately through GitHub:
+[open a private security advisory](https://github.com/nirholas/lstm-bitcoin-prediction.ipynb/security/advisories/new).
 
-If you discover a security issue, please report it responsibly:
+Include the steps to reproduce and the affected cell or file. Please allow reasonable time for a fix before disclosing.
 
-1. **Do NOT** open a public issue
-2. Email the maintainer or open a private security advisory on GitHub
-3. Include steps to reproduce the vulnerability
-4. Allow reasonable time for a fix before disclosure
+## Things worth reporting
 
-## Supported Versions
+- An API key or other secret committed to the notebook or its saved outputs.
+- A notebook cell that executes untrusted content from the downloaded data.
+- A dependency in `requirements.txt` with a known vulnerability that affects running the notebook.
 
-| Version | Supported |
-|---------|-----------|
-| latest  | ✅        |
+## Supported versions
+
+Only the current `master` branch is maintained.
